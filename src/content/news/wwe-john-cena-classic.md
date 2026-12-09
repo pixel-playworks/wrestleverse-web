@@ -1,5 +1,5 @@
 ---
-title: "WWE John Cena Classic 2026"
+title: "WWE John Cena Classic"
 date: "2026-12-09"
 image: "./images/wwe/2026-john-cena-classic.jpg"
 description: "John Cena Classic 2026: Date, Start Time, How to Watch, Match Card and Everything You Need to Know"
